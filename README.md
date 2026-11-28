@@ -15,9 +15,9 @@ University of California, Merced
 </div>
 
 <p align="center">
-  <a href="https://youtu.be/9f1_wOJrBkM"><img src="assets/video_thumbnail.jpg" width="48%" alt="Watch the UGV demo on YouTube"/></a>
-  <img src="assets/trajectory.jpg" width="48%" alt="UGV trajectory"/>
-  <br/><em>Left: the autonomous run (click to watch). Right: the UGV drives a startup circle, then follows EMGR-guided waypoints and stops ~1.8 m from the true ethanol source.</em>
+  <a href="https://youtu.be/9f1_wOJrBkM"><img src="assets/field_run.gif" width="54%" alt="UGV field run"/></a>
+  <img src="assets/trajectory.jpg" width="42%" alt="UGV trajectory"/>
+  <br/><em>Left: the autonomous field run around the ethanol source (8× speed; click for the full video). Right: the startup circle, then the EMGR-guided waypoints, converging ~1.8 m from the true source.</em>
 </p>
 
 ## Abstract
