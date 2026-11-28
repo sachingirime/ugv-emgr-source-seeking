@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "A Low-Cost Autonomous Diffusing Gas Source Detection System with a UGV and Empirical Observability Gramian"
+authors:
+  - family-names: Giri
+    given-names: Sachin
+  - family-names: LiWang
+    given-names: Brandon
+  - family-names: Kuang
+    given-names: Alan
+  - family-names: Hollenbeck
+    given-names: Derek
+  - family-names: Chen
+    given-names: YangQuan
+preferred-citation:
+  type: conference-paper
+  title: "A Low-Cost Autonomous Diffusing Gas Source Detection System with a UGV and Empirical Observability Gramian"
+  authors:
+    - family-names: Giri
+      given-names: Sachin
+    - family-names: LiWang
+      given-names: Brandon
+    - family-names: Kuang
+      given-names: Alan
+    - family-names: Hollenbeck
+      given-names: Derek
+    - family-names: Chen
+      given-names: YangQuan
+  collection-title: "2025 11th International Conference on Mechanical and Electronics Engineering (ICMEE)"
+  publisher:
+    name: IEEE
+  start: 228
+  end: 233
+  year: 2025
+  doi: "10.1109/ICMEE68468.2025.11749834"

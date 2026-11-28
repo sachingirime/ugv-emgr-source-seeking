@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+logs/
+*.csv
+nextwaypoint_log.txt
+.DS_Store
